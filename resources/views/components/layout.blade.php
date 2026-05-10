@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang ="en" data-theme ="lofi">
+<html lang ="ru" data-theme ="lofi">
 <head>
     <meta charset="UTF-8">
     <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
@@ -16,8 +16,8 @@
             <a href ="/" class="btn btn-ghost text-xl">🐦 Chirper</a>
         </div>
         <div class="navbar-end gap-2">
-            <a href="#" class="btn btn-ghost btn-sm">Sign In</a>
-            <a href="#" class="btn btn-primary btn-sm">Sign Up</a>
+            <a href="#" class="btn btn-ghost btn-sm">Вход</a>
+            <a href="#" class="btn btn-primary btn-sm">Регистрация</a>
         </div>
     </nav>
 
@@ -27,11 +27,8 @@
 
     <footer class="footer footer-center p-5 bg-base-300 text-base-content text-xs">
         <div>
-            <p>© {{ date('Y') }} Chirper - Built with Laravel and санек</p>
+            <p>© {{ date('Y') }} By санек</p>
         </div>
     </footer>
-</body>
-</html>
-    </nav>
 </body>
 </html>
